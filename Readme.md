@@ -1,7 +1,7 @@
 # รายชื่อสมาชิกกลุ่ม
 
-<img width="1098" height="725" alt="Knn-app" src="https://github.com/user-attachments/assets/5fb27b6a-ab2f-4ae4-87a1-b579a2d328ca" />
-
 1. นายสหรัถ บุญเนาว์ 673450201-5
 2. นายภราดา สว่างไพศาลกุล	673450198-8
 3. นายวิชาภพ สดใส 673450394-8 
+
+<img width="1098" height="725" alt="Knn-app" src="https://github.com/user-attachments/assets/5fb27b6a-ab2f-4ae4-87a1-b579a2d328ca" />
